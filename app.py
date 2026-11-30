@@ -12,3 +12,7 @@ def login(user, password):
 
 def signup(user, password):
     return len(password) >= 8
+
+
+def logout(user):
+    return user + " вийшов"
