@@ -8,3 +8,7 @@ if __name__ == "__main__":
 
 def login(user, password):
     return user == "admin" and password == "secret"
+
+
+def signup(user, password):
+    return len(password) >= 8
